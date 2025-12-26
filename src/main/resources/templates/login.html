@@ -1,0 +1,39 @@
+<!--<form action="/login" method="post">
+ Username:<input name="username"><br>
+ Password:<input name="password" type="password"><br>
+ <button>Login</button>
+ 
+ <a href="/register">Register</a>
+</form>
+-->
+
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Bank App - Welcome</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+
+<h2>Welcome to Bank Application</h2>
+<p>Please login to continue! Register if you are a new user</p>
+
+<form action="/login" method="post">
+    Username:
+    <input type="text" name="username" placeholder="Enter username" required>
+    <br><br>
+
+    Password:
+    <input type="password" name="password" placeholder="Enter password" required>
+    <br><br>
+
+    <button type="submit">Login</button>
+</form>
+
+<br>
+
+<p>New user?</p>
+<a href="/register">Register</a>
+
+</body>
+</html>

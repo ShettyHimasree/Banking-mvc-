@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+
+<h2>Dashboard</h2>
+
+<h3>Your Account Number:
+    <span th:text="${accountNo}"></span>
+</h3>
+
+<!-- Deposit -->
+<form action="/bank/deposit" method="post">
+    <input type="hidden" name="accountNo" th:value="${accountNo}">
+    Amount:
+    <input name="amount" placeholder="Enter amount" required>
+    <button type="submit">Deposit</button>
+</form>
+
+<br>
+
+<!-- Withdraw -->
+<form action="/bank/withdraw" method="post">
+    <input type="hidden" name="accountNo" th:value="${accountNo}">
+    Amount:
+    <input name="amount" placeholder="Enter amount" required>
+    <button type="submit">Withdraw</button>
+</form>
+
+<br>
+
+<!-- Check Balance -->
+<form action="/bank/balance" method="get">
+    <input type="hidden" name="accountNo" th:value="${accountNo}">
+    <!--<button type="submit">Check Balance</button>--> 
+	<h3>Balance:
+	        <span th:text="${balance}"></span>
+	    </h3>
+</form>
+
+
+
+<br>
+
+<a href="/logout">Logout</a>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+<!--<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+
+<h2>Dashboard</h2>
+
+<h3>Your Account Number: <span th:text="${accountNo}"></span></h3>
+
+ Deposit 
+<form action="/bank/deposit" method="post">
+    Account:
+    <input name="accountNo" th:value="${accountNo}" readonly><br>
+
+    Amount:
+    <input name="amount" placeholder="Enter amount"><br>
+
+    <button>Deposit</button>
+</form>
+
+ Withdraw 
+<form action="/bank/withdraw" method="post">
+    Account:
+    <input name="accountNo" th:value="${accountNo}" readonly><br>
+
+    Amount:
+    <input name="amount" placeholder="Enter amount"><br>
+
+    <button >Withdraw</button>
+</form>
+
+ Check Balance 
+<form action="/bank/balance" method="get">
+    Account:
+    <input name="accountNo" th:value="${accountNo}" readonly><br>
+    <button  id="bal"/>Check Balance</button>
+	
+    <h3>Balance: <span th:text="${balance}"></span></h3> 
+</form>
+
+
+<a href="/logout">Logout</a>
+<script>
+	document.getElementById("bal").onclick=function (){
+		this.innerText ="${balance}"
+		
+	};
+</script>
+</body>
+</html>
+-->
